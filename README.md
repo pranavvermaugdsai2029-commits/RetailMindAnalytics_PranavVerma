@@ -25,5 +25,5 @@ This agent uses a **Router Pattern** with LLM-based intent classification (Gemin
 
 ### 1. Clone the repo
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/pranavvermaugdsai2029-commits/RetailMindAnalytics_PranavVerma.git
 cd retailmind-agent
